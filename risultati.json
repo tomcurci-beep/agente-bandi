@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-27 18:47:00.335950",
+  "data": "2026-11-28 17:26:57.800471",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,20 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Bando “Lo Sport è vita”",
-          "ente": "Sport e Salute",
-          "scadenza": "SCADENZA:28/11/2026",
-          "link": "https://infobandi.csvnet.it/bando-lo-sport-e-vita/",
-          "dotazione": "contributo massimo concedibile per singolo progetto è pari a:\nlinea 1:\n1.000.000 di euro.\nlinea 2:\n200.000 euro",
-          "documenti": [],
-          "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
-          "destinatari": [
-            "ets",
-            "ssd",
-            "asd"
-          ]
-        },
         {
           "titolo": "Otto per mille dell’Unione Induista Italiana – anno 2026",
           "ente": "Unione Induista Italiana",
@@ -122,6 +108,20 @@
           "destinatari": [
             "ets"
           ]
+        },
+        {
+          "titolo": "Bando “Fabbrica – Spazi Civici per la Gioventù”",
+          "ente": "Sport e Salute",
+          "scadenza": "SCADENZA:18/12/2026",
+          "link": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
+          "dotazione": "contributo\nil finanziamento richiedibile per ciascun progetto è compreso\ntra 150.000 e 250.000 euro",
+          "documenti": [],
+          "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
+          "destinatari": [
+            "ets",
+            "asd",
+            "ssd"
+          ]
         }
       ]
     },
@@ -141,8 +141,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "ets",
-            "ssd",
-            "asd"
+            "asd",
+            "ssd"
           ]
         },
         {
@@ -157,8 +157,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "ets",
-            "ssd",
-            "asd"
+            "asd",
+            "ssd"
           ]
         },
         {
@@ -168,7 +168,7 @@
           "link": "https://www.sport.governo.it/it/bandi-e-avvisi/avviamento-allesercizio-dello-sport-delle-persone-con-disabilita-tramite-luso-di-ausili/avviso-2023/pubblicato-lavviso-per-lacquisto-di-ausili-sportivi-ad-uso-gratuito/",
           "dotazione": "",
           "documenti": [],
-          "oggetto": "pubblicato l'avviso per l'acquisto di ausili sportivi ad uso gratuito",
+          "oggetto": "",
           "destinatari": []
         },
         {
@@ -239,8 +239,8 @@
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.56 842.04] /contents 4 0 r/group<",
           "destinatari": [
             "ets",
-            "ssd",
-            "asd"
+            "asd",
+            "ssd"
           ]
         },
         {
