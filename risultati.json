@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-28 17:26:57.800471",
+  "data": "2026-11-29 17:34:49.121799",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -118,8 +118,8 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "ets",
             "asd",
+            "ets",
             "ssd"
           ]
         }
@@ -140,8 +140,8 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "asd",
+            "ets",
             "ssd"
           ]
         },
@@ -156,8 +156,8 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "asd",
+            "ets",
             "ssd"
           ]
         },
@@ -168,7 +168,7 @@
           "link": "https://www.sport.governo.it/it/bandi-e-avvisi/avviamento-allesercizio-dello-sport-delle-persone-con-disabilita-tramite-luso-di-ausili/avviso-2023/pubblicato-lavviso-per-lacquisto-di-ausili-sportivi-ad-uso-gratuito/",
           "dotazione": "",
           "documenti": [],
-          "oggetto": "",
+          "oggetto": "pubblicato l'avviso per l'acquisto di ausili sportivi ad uso gratuito",
           "destinatari": []
         },
         {
@@ -180,8 +180,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "ets",
-            "aps"
+            "aps",
+            "ets"
           ]
         },
         {
@@ -203,8 +203,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "aps",
-            "odv"
+            "odv",
+            "aps"
           ]
         },
         {
@@ -238,8 +238,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.56 842.04] /contents 4 0 r/group<",
           "destinatari": [
-            "ets",
             "asd",
+            "ets",
             "ssd"
           ]
         },
@@ -252,8 +252,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/annots[ 22 0 r 24 0 r 30 0 r 31 0 r 33 0 r 35 0 r 37 0 r 39 0 r 40 0 r 42 0 r 43 0 r 46 0 r 48 0 r 49 0 r 50 0 r 52 0 r] /mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "aps",
-            "odv"
+            "odv",
+            "aps"
           ]
         }
       ]
