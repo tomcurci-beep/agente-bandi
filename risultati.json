@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-29 17:34:49.121799",
+  "data": "2026-11-30 22:15:27.277661",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -118,9 +118,9 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
+            "ssd",
             "asd",
-            "ets",
-            "ssd"
+            "ets"
           ]
         }
       ]
@@ -140,9 +140,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
+            "ssd",
             "asd",
-            "ets",
-            "ssd"
+            "ets"
           ]
         },
         {
@@ -156,9 +156,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
+            "ssd",
             "asd",
-            "ets",
-            "ssd"
+            "ets"
           ]
         },
         {
@@ -238,9 +238,9 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.56 842.04] /contents 4 0 r/group<",
           "destinatari": [
+            "ssd",
             "asd",
-            "ets",
-            "ssd"
+            "ets"
           ]
         },
         {
