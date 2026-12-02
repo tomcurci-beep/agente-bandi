@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-30 22:15:27.277661",
+  "data": "2026-12-02 06:43:34.728841",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,60 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Otto per mille dell’Unione Induista Italiana – anno 2026",
-          "ente": "Unione Induista Italiana",
-          "scadenza": "SCADENZA:30/11/2026",
-          "link": "https://infobandi.csvnet.it/otto-per-mille-dellunione-induista-italiana-anno-2026/",
-          "dotazione": "",
-          "documenti": [
-            "modulo"
-          ],
-          "oggetto": "otto per mille dell’unione induista italiana – anno 2026 – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Premio Giancarlo Pignone 2026 per progetti a favore delle persone con disabilità",
-          "ente": "Harambee Italia",
-          "scadenza": "SCADENZA:30/11/2026",
-          "link": "https://infobandi.csvnet.it/premio-giancarlo-pignone-2026-per-progetti-a-favore-delle-persone-con-disabilita/",
-          "dotazione": "contributo\nai\ntre progetti\nindividuati come vincitori del premio sarà destinato un contributo di\n1.500 euro",
-          "documenti": [],
-          "oggetto": "premio giancarlo pignone 2026 per progetti a favore delle persone con disabilità – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "“Tackling Violence Against Children” – Bando 2026 per Italia e Senegal",
-          "ente": "AXA Foundation for Human Progress",
-          "scadenza": "SCADENZA:30/11/2026",
-          "link": "https://infobandi.csvnet.it/tackling-violence-against-children-bando-2026-per-italia-e-senegal/",
-          "dotazione": "budget del progetto deve essere compreso\ntra 50.000 e 170.000 euro",
-          "documenti": [],
-          "oggetto": "“tackling violence against children” – bando 2026 per italia e senegal – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
-        },
-        {
-          "titolo": "Otto per mille a gestione diretta statale: bando straordinario cultura&scienza",
-          "ente": "Presidenza del Consiglio",
-          "scadenza": "SCADENZA:30/11/2026",
-          "link": "https://infobandi.csvnet.it/otto-per-mille-a-gestione-diretta-statale-bando-straordinario-culturascienza/",
-          "dotazione": "dotazione finanziaria disponibile\nla dotazione complessiva del bando è pari a\n19.248.542,96 euro",
-          "documenti": [],
-          "oggetto": "otto per mille a gestione diretta statale: bando straordinario cultura&scienza – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "International Trans Fund – contributi 2026",
-          "ente": "International Trans Fund",
-          "scadenza": "SCADENZA:01/12/2026",
-          "link": "https://infobandi.csvnet.it/international-trans-fund-contributi-2026/",
-          "dotazione": "",
-          "documenti": [],
-          "oggetto": "international trans fund – contributi 2026 – infobandi csvnet",
-          "destinatari": []
-        },
         {
           "titolo": "Erase Indifference Challenge 2026",
           "ente": "Auschwitz Pledge Foundation",
@@ -118,10 +64,73 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
+            "ssd"
+          ]
+        },
+        {
+          "titolo": "Premio Edufin Index 2026/2027 | Donne che contano",
+          "ente": "Generali Italia e Fondazione Alleanza",
+          "scadenza": "SCADENZA:20/12/2026",
+          "link": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/",
+          "dotazione": "dotazione finanziaria disponibile\nil montepremi complessivo è pari a 15.000 euro",
+          "documenti": [
+            "modulo"
+          ],
+          "oggetto": "premio edufin index 2026/2027 | donne che contano – infobandi csvnet",
+          "destinatari": [
             "ets"
           ]
+        },
+        {
+          "titolo": "Bando “Natura di prossimità”",
+          "ente": "NOPLANETB",
+          "scadenza": "SCADENZA:23/12/2026",
+          "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
+          "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
+          "documenti": [
+            "modulo",
+            "domanda"
+          ],
+          "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
+          "destinatari": []
+        },
+        {
+          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
+          "ente": "Gruppo Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
+          "ente": "Fondazione Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
+          "dotazione": "",
+          "documenti": [
+            "modulo",
+            "domanda",
+            "progetto"
+          ],
+          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Iniziative in cofinanziamento per l’inclusione digitale – Regolamento 2026",
+          "ente": "Fondo per la Repubblica Digitale",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
+          "dotazione": "dotazione finanziaria disponibile\nil fondo mette a disposizione uno stanziamento iniziale pari a\n9.480.452 euro",
+          "documenti": [],
+          "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -140,9 +149,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -156,9 +165,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -180,8 +189,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "aps",
-            "ets"
+            "ets",
+            "aps"
           ]
         },
         {
@@ -238,9 +247,9 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.56 842.04] /contents 4 0 r/group<",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
-            "ets"
+            "ssd"
           ]
         },
         {
