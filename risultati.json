@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-03 11:09:46.081063",
+  "data": "2026-12-04 17:50:05.078480",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -90,35 +90,11 @@
           "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
           "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
           "documenti": [
-            "modulo",
-            "domanda"
+            "domanda",
+            "modulo"
           ],
           "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
           "destinatari": []
-        },
-        {
-          "titolo": "Iniziative in cofinanziamento per l’inclusione digitale – Regolamento 2026",
-          "ente": "Fondo per la Repubblica Digitale",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
-          "dotazione": "dotazione finanziaria disponibile\nil fondo mette a disposizione uno stanziamento iniziale pari a\n9.480.452 euro",
-          "documenti": [],
-          "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
-          "ente": "Ministero per le disabilità",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
-          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
         },
         {
           "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
@@ -130,6 +106,30 @@
             "domanda"
           ],
           "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
+          "ente": "Fondazione Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
+          "dotazione": "",
+          "documenti": [
+            "progetto",
+            "domanda",
+            "modulo"
+          ],
+          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Iniziative in cofinanziamento per l’inclusione digitale – Regolamento 2026",
+          "ente": "Fondo per la Repubblica Digitale",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
+          "dotazione": "dotazione finanziaria disponibile\nil fondo mette a disposizione uno stanziamento iniziale pari a\n9.480.452 euro",
+          "documenti": [],
+          "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
           "destinatari": []
         }
       ]
@@ -211,8 +211,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "aps",
-            "ets"
+            "ets",
+            "aps"
           ]
         },
         {
@@ -234,8 +234,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "aps",
-            "odv"
+            "odv",
+            "aps"
           ]
         },
         {
