@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-04 17:50:05.078480",
+  "data": "2026-12-05 17:51:29.089945",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,18 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Erase Indifference Challenge 2026",
-          "ente": "Auschwitz Pledge Foundation",
-          "scadenza": "SCADENZA:04/12/2026",
-          "link": "https://infobandi.csvnet.it/erase-indifference-challenge-2026/",
-          "dotazione": "dotazione finanziaria disponibile\nviene messo a disposizione un totale di\n90.000 euro",
-          "documenti": [
-            "modulo"
-          ],
-          "oggetto": "erase indifference challenge 2026 – infobandi csvnet",
-          "destinatari": []
-        },
         {
           "titolo": "Nave Italia – Preselezione dei progetti da realizzarsi nel 2027",
           "ente": "Nave Italia",
@@ -64,9 +52,9 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "ets",
+            "asd",
             "ssd",
-            "asd"
+            "ets"
           ]
         },
         {
@@ -115,8 +103,8 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
-            "progetto",
             "domanda",
+            "progetto",
             "modulo"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
@@ -131,6 +119,20 @@
           "documenti": [],
           "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
+          "ente": "Ministero per le disabilità",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
+          "destinatari": [
+            "ets"
+          ]
         }
       ]
     },
@@ -149,9 +151,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
+            "asd",
             "ssd",
-            "asd"
+            "ets"
           ]
         },
         {
@@ -165,9 +167,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
+            "asd",
             "ssd",
-            "asd"
+            "ets"
           ]
         },
         {
@@ -211,8 +213,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "ets",
-            "aps"
+            "aps",
+            "ets"
           ]
         },
         {
@@ -234,8 +236,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "odv",
-            "aps"
+            "aps",
+            "odv"
           ]
         },
         {
