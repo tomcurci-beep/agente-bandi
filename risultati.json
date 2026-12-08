@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-07 22:40:43.613591",
+  "data": "2026-12-08 21:15:59.390368",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,18 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Nave Italia – Preselezione dei progetti da realizzarsi nel 2027",
-          "ente": "Nave Italia",
-          "scadenza": "SCADENZA:07/12/2026",
-          "link": "https://infobandi.csvnet.it/nave-italia-preselezione-dei-progetti-da-realizzarsi-nel-2027/",
-          "dotazione": "contributo\nil costo di ogni progetto è di 1.800 euro",
-          "documenti": [],
-          "oggetto": "nave italia – preselezione dei progetti da realizzarsi nel 2027 – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
-        },
         {
           "titolo": "Call for ideas 2026 di Fondazione Allianz Umana Mente",
           "ente": "Fondazione Allianz Umana Mente",
@@ -78,36 +66,10 @@
           "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
           "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
           "documenti": [
-            "modulo",
-            "domanda"
+            "domanda",
+            "modulo"
           ],
           "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
-          "destinatari": []
-        },
-        {
-          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
-          "ente": "Gruppo Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-          "dotazione": "",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
-          "ente": "Fondazione Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
-          "dotazione": "",
-          "documenti": [
-            "modulo",
-            "progetto",
-            "domanda"
-          ],
-          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
         },
         {
@@ -133,6 +95,42 @@
           "destinatari": [
             "ets"
           ]
+        },
+        {
+          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
+          "ente": "Gruppo Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
+          "ente": "Fondazione Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
+          "dotazione": "",
+          "documenti": [
+            "domanda",
+            "progetto",
+            "modulo"
+          ],
+          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
+          "ente": "Commissione europea - DG Istruzione, Cultura, Gioventù, Sport - EACEA",
+          "scadenza": "SCADENZA:07/01/2027",
+          "link": "https://infobandi.csvnet.it/sport-e-inclusione-giovanile-per-sostenere-i-giovani-colpiti-dalle-crisi-umanitarie/",
+          "dotazione": "dotazione finanziaria disponibile\n1.920.000 euro",
+          "documenti": [],
+          "oggetto": "sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -213,8 +211,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "ets",
-            "aps"
+            "aps",
+            "ets"
           ]
         },
         {
@@ -236,8 +234,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "odv",
-            "aps"
+            "aps",
+            "odv"
           ]
         },
         {
