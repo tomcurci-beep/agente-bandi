@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-08 21:15:59.390368",
+  "data": "2026-12-09 23:58:09.648599",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -40,9 +40,9 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "ets",
             "ssd",
-            "asd"
+            "asd",
+            "ets"
           ]
         },
         {
@@ -73,6 +73,32 @@
           "destinatari": []
         },
         {
+          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
+          "ente": "Gruppo Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
+          "ente": "Fondazione Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
+          "dotazione": "",
+          "documenti": [
+            "progetto",
+            "domanda",
+            "modulo"
+          ],
+          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
+          "destinatari": []
+        },
+        {
           "titolo": "Iniziative in cofinanziamento per l’inclusione digitale – Regolamento 2026",
           "ente": "Fondo per la Repubblica Digitale",
           "scadenza": "SCADENZA:31/12/2026",
@@ -95,32 +121,6 @@
           "destinatari": [
             "ets"
           ]
-        },
-        {
-          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
-          "ente": "Gruppo Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-          "dotazione": "",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
-          "ente": "Fondazione Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
-          "dotazione": "",
-          "documenti": [
-            "domanda",
-            "progetto",
-            "modulo"
-          ],
-          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
-          "destinatari": []
         },
         {
           "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
@@ -149,9 +149,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "ssd",
-            "asd"
+            "asd",
+            "ets"
           ]
         },
         {
@@ -165,9 +165,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "ssd",
-            "asd"
+            "asd",
+            "ets"
           ]
         },
         {
@@ -234,8 +234,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "aps",
-            "odv"
+            "odv",
+            "aps"
           ]
         },
         {
