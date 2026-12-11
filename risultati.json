@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-09 23:58:09.648599",
+  "data": "2026-12-11 02:27:16.317588",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -10,28 +10,6 @@
       "totale": 10,
       "bandi": [
         {
-          "titolo": "Call for ideas 2026 di Fondazione Allianz Umana Mente",
-          "ente": "Fondazione Allianz Umana Mente",
-          "scadenza": "SCADENZA:10/12/2026",
-          "link": "https://infobandi.csvnet.it/call-for-ideas-2026-di-fondazione-allianz-umanamente/",
-          "dotazione": "contributo\nil contributo massimo concedibile è di\n150.000 euro",
-          "documenti": [],
-          "oggetto": "call for ideas 2026 di fondazione allianz umana mente – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Iniziativa Beni confiscati – Regolamento 2026",
-          "ente": "Fondazione CON IL SUD",
-          "scadenza": "SCADENZA:10/12/2026",
-          "link": "https://infobandi.csvnet.it/iniziativa-beni-confiscati-regolamento-2026/",
-          "dotazione": "contributo\nil contributo non può essere superiore a\n400.000 euro",
-          "documenti": [],
-          "oggetto": "iniziativa beni confiscati – regolamento 2026 – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
-        },
-        {
           "titolo": "Bando “Fabbrica – Spazi Civici per la Gioventù”",
           "ente": "Sport e Salute",
           "scadenza": "SCADENZA:18/12/2026",
@@ -40,9 +18,9 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "ssd",
             "asd",
-            "ets"
+            "ets",
+            "ssd"
           ]
         },
         {
@@ -66,8 +44,8 @@
           "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
           "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
           "documenti": [
-            "domanda",
-            "modulo"
+            "modulo",
+            "domanda"
           ],
           "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
           "destinatari": []
@@ -91,9 +69,9 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
-            "progetto",
+            "modulo",
             "domanda",
-            "modulo"
+            "progetto"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
@@ -131,6 +109,26 @@
           "documenti": [],
           "oggetto": "sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Progetti transfrontalieri di alfabetizzazione mediatica",
+          "ente": "Commissione Europea - DG CONNECT",
+          "scadenza": "SCADENZA:20/01/2027",
+          "link": "https://infobandi.csvnet.it/progetti-transfrontalieri-di-alfabetizzazione-mediatica/",
+          "dotazione": "dotazione finanziaria disponibile\n3.500.000 euro",
+          "documenti": [],
+          "oggetto": "progetti transfrontalieri di alfabetizzazione mediatica – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "Bando “Polaris+ – Iniziative per l’orientamento e la formazione di studenti e studentesse in ambito STEM”",
+          "ente": "Fondo per la Repubblica Digitale",
+          "scadenza": "SCADENZA:21/01/2027",
+          "link": "https://infobandi.csvnet.it/bando-polaris-iniziative-per-lorientamento-e-la-formazione-di-studenti-e-studentesse-in-ambito-stem-2/",
+          "dotazione": "",
+          "documenti": [],
+          "oggetto": "bando “polaris+ – iniziative per l’orientamento e la formazione di studenti e studentesse in ambito stem” – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -149,9 +147,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ssd",
             "asd",
-            "ets"
+            "ets",
+            "ssd"
           ]
         },
         {
@@ -165,9 +163,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ssd",
             "asd",
-            "ets"
+            "ets",
+            "ssd"
           ]
         },
         {
@@ -234,8 +232,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "odv",
-            "aps"
+            "aps",
+            "odv"
           ]
         },
         {
