@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-12 02:19:16.956158",
+  "data": "2026-12-13 01:01:23.382232",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -18,9 +18,9 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "asd",
+            "ssd",
             "ets",
-            "ssd"
+            "asd"
           ]
         },
         {
@@ -51,6 +51,20 @@
           "destinatari": []
         },
         {
+          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
+          "ente": "Ministero per le disabilità",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
+          "destinatari": [
+            "ets"
+          ]
+        },
+        {
           "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
           "ente": "Gruppo Intesa Sanpaolo",
           "scadenza": "SCADENZA:31/12/2026",
@@ -69,9 +83,9 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
-            "progetto",
             "modulo",
-            "domanda"
+            "domanda",
+            "progetto"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
@@ -85,20 +99,6 @@
           "documenti": [],
           "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
           "destinatari": []
-        },
-        {
-          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
-          "ente": "Ministero per le disabilità",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
-          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
         },
         {
           "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
@@ -147,9 +147,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "asd",
+            "ssd",
             "ets",
-            "ssd"
+            "asd"
           ]
         },
         {
@@ -163,9 +163,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "asd",
+            "ssd",
             "ets",
-            "ssd"
+            "asd"
           ]
         },
         {
