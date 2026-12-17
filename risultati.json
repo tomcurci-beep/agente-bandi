@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-16 19:23:00.210385",
+  "data": "2026-12-17 15:41:59.634114",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -18,9 +18,9 @@
           "documenti": [],
           "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -44,8 +44,8 @@
           "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
           "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
           "documenti": [
-            "domanda",
-            "modulo"
+            "modulo",
+            "domanda"
           ],
           "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
           "destinatari": []
@@ -69,8 +69,8 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
-            "domanda",
             "modulo",
+            "domanda",
             "progetto"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
@@ -147,9 +147,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -163,9 +163,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ssd",
+            "ets",
             "asd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -232,8 +232,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "aps",
-            "odv"
+            "odv",
+            "aps"
           ]
         },
         {
