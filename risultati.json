@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-17 15:41:59.634114",
+  "data": "2026-12-18 15:40:30.256741",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,20 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Bando “Fabbrica – Spazi Civici per la Gioventù”",
-          "ente": "Sport e Salute",
-          "scadenza": "SCADENZA:18/12/2026",
-          "link": "https://infobandi.csvnet.it/bando-fabbrica-spazi-civici-per-la-gioventu/",
-          "dotazione": "contributo\nil finanziamento richiedibile per ciascun progetto è compreso\ntra 150.000 e 250.000 euro",
-          "documenti": [],
-          "oggetto": "bando “fabbrica – spazi civici per la gioventù” – infobandi csvnet",
-          "destinatari": [
-            "ets",
-            "asd",
-            "ssd"
-          ]
-        },
         {
           "titolo": "Premio Edufin Index 2026/2027 | Donne che contano",
           "ente": "Generali Italia e Fondazione Alleanza",
@@ -44,22 +30,10 @@
           "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
           "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
           "documenti": [
-            "modulo",
-            "domanda"
+            "domanda",
+            "modulo"
           ],
           "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
-          "destinatari": []
-        },
-        {
-          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
-          "ente": "Gruppo Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-          "dotazione": "",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
           "destinatari": []
         },
         {
@@ -69,8 +43,8 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
-            "modulo",
             "domanda",
+            "modulo",
             "progetto"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
@@ -101,6 +75,18 @@
           ]
         },
         {
+          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
+          "ente": "Gruppo Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
+          "destinatari": []
+        },
+        {
           "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
           "ente": "Commissione europea - DG Istruzione, Cultura, Gioventù, Sport - EACEA",
           "scadenza": "SCADENZA:07/01/2027",
@@ -129,6 +115,16 @@
           "documenti": [],
           "oggetto": "bando “polaris+ – iniziative per l’orientamento e la formazione di studenti e studentesse in ambito stem” – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Meccanismo di risposta rapida per la libertà dei media",
+          "ente": "Commissione Europea - DG CONNECT",
+          "scadenza": "SCADENZA:27/01/2027",
+          "link": "https://infobandi.csvnet.it/meccanismo-di-risposta-rapida-per-la-liberta-dei-media/",
+          "dotazione": "dotazione finanziaria disponibile\n3.000.000 euro",
+          "documenti": [],
+          "oggetto": "meccanismo di risposta rapida per la libertà dei media – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -147,9 +143,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "asd",
-            "ssd"
+            "ssd",
+            "ets"
           ]
         },
         {
@@ -163,9 +159,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "asd",
-            "ssd"
+            "ssd",
+            "ets"
           ]
         },
         {
@@ -232,8 +228,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "odv",
-            "aps"
+            "aps",
+            "odv"
           ]
         },
         {
