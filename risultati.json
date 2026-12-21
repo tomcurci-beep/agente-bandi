@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-20 15:10:04.505668",
+  "data": "2026-12-21 18:46:46.515972",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -10,45 +10,17 @@
       "totale": 10,
       "bandi": [
         {
-          "titolo": "Premio Edufin Index 2026/2027 | Donne che contano",
-          "ente": "Generali Italia e Fondazione Alleanza",
-          "scadenza": "SCADENZA:20/12/2026",
-          "link": "https://infobandi.csvnet.it/premio-edufin-index-2026-2027-donne-che-contano/",
-          "dotazione": "dotazione finanziaria disponibile\nil montepremi complessivo è pari a 15.000 euro",
-          "documenti": [
-            "modulo"
-          ],
-          "oggetto": "premio edufin index 2026/2027 | donne che contano – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
-        },
-        {
           "titolo": "Bando “Natura di prossimità”",
           "ente": "NOPLANETB",
           "scadenza": "SCADENZA:23/12/2026",
           "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
           "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
           "documenti": [
-            "domanda",
-            "modulo"
+            "modulo",
+            "domanda"
           ],
           "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
           "destinatari": []
-        },
-        {
-          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
-          "ente": "Ministero per le disabilità",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
-          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
         },
         {
           "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
@@ -69,9 +41,9 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
+            "modulo",
             "progetto",
-            "domanda",
-            "modulo"
+            "domanda"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
@@ -85,6 +57,20 @@
           "documenti": [],
           "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
+          "ente": "Ministero per le disabilità",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
+          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
+          "destinatari": [
+            "ets"
+          ]
         },
         {
           "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
@@ -125,6 +111,16 @@
           "documenti": [],
           "oggetto": "meccanismo di risposta rapida per la libertà dei media – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Bando 2027 Otto per Mille Valdese",
+          "ente": "Chiesa Evangelica Valdese",
+          "scadenza": "SCADENZA:29/01/2027",
+          "link": "https://infobandi.csvnet.it/bando-2027-otto-per-mille-valdese/",
+          "dotazione": "contributo massimo di\n20.000 euro",
+          "documenti": [],
+          "oggetto": "bando 2027 otto per mille valdese – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -144,8 +140,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "asd",
-            "ssd",
-            "ets"
+            "ets",
+            "ssd"
           ]
         },
         {
@@ -160,8 +156,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "asd",
-            "ssd",
-            "ets"
+            "ets",
+            "ssd"
           ]
         },
         {
