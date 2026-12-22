@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-21 18:46:46.515972",
+  "data": "2026-12-22 16:34:58.064622",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -42,8 +42,8 @@
           "dotazione": "",
           "documenti": [
             "modulo",
-            "progetto",
-            "domanda"
+            "domanda",
+            "progetto"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
@@ -140,8 +140,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "asd",
-            "ets",
-            "ssd"
+            "ssd",
+            "ets"
           ]
         },
         {
@@ -156,8 +156,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "asd",
-            "ets",
-            "ssd"
+            "ssd",
+            "ets"
           ]
         },
         {
@@ -167,7 +167,7 @@
           "link": "https://www.sport.governo.it/it/bandi-e-avvisi/avviamento-allesercizio-dello-sport-delle-persone-con-disabilita-tramite-luso-di-ausili/avviso-2023/pubblicato-lavviso-per-lacquisto-di-ausili-sportivi-ad-uso-gratuito/",
           "dotazione": "",
           "documenti": [],
-          "oggetto": "pubblicato l'avviso per l'acquisto di ausili sportivi ad uso gratuito",
+          "oggetto": "",
           "destinatari": []
         },
         {
@@ -224,8 +224,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "odv",
-            "aps"
+            "aps",
+            "odv"
           ]
         },
         {
