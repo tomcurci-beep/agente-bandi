@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-22 16:34:58.064622",
+  "data": "2026-12-23 16:25:49.540294",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,19 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Bando “Natura di prossimità”",
-          "ente": "NOPLANETB",
-          "scadenza": "SCADENZA:23/12/2026",
-          "link": "https://infobandi.csvnet.it/bando-natura-di-prossimita/",
-          "dotazione": "contributo\nè previsto un contributo compreso tra\n6.000 e 7.000 euro",
-          "documenti": [
-            "modulo",
-            "domanda"
-          ],
-          "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
-          "destinatari": []
-        },
         {
           "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
           "ente": "Gruppo Intesa Sanpaolo",
@@ -42,8 +29,8 @@
           "dotazione": "",
           "documenti": [
             "modulo",
-            "domanda",
-            "progetto"
+            "progetto",
+            "domanda"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
@@ -121,6 +108,18 @@
           "documenti": [],
           "oggetto": "bando 2027 otto per mille valdese – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Bando 2027 del “Fondo Nazionale per la rievocazione storica”",
+          "ente": "Ministero della Cultura",
+          "scadenza": "SCADENZA:31/01/2027",
+          "link": "https://infobandi.csvnet.it/bando-2027-del-fondo-nazionale-per-la-rievocazione-storica/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "bando 2027 del “fondo nazionale per la rievocazione storica” – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -139,9 +138,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
+            "ets",
             "asd",
-            "ssd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -155,9 +154,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
+            "ets",
             "asd",
-            "ssd",
-            "ets"
+            "ssd"
           ]
         },
         {
@@ -167,7 +166,17 @@
           "link": "https://www.sport.governo.it/it/bandi-e-avvisi/avviamento-allesercizio-dello-sport-delle-persone-con-disabilita-tramite-luso-di-ausili/avviso-2023/pubblicato-lavviso-per-lacquisto-di-ausili-sportivi-ad-uso-gratuito/",
           "dotazione": "",
           "documenti": [],
-          "oggetto": "",
+          "oggetto": "pubblicato l'avviso per l'acquisto di ausili sportivi ad uso gratuito",
+          "destinatari": []
+        },
+        {
+          "titolo": "Scarica l'Avviso Pubblico",
+          "ente": "Sport e Salute",
+          "scadenza": "",
+          "link": "https://www.sportesalute.eu/images/scuola/primaria/Avviso_Pubblico_Tutor_Sport_a_Scuola_6-11_anni_a.s._2026_2027.pdf",
+          "dotazione": "",
+          "documenti": [],
+          "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": []
         },
         {
@@ -186,23 +195,13 @@
           "titolo": "Scarica l'Avviso Pubblico",
           "ente": "Sport e Salute",
           "scadenza": "",
-          "link": "https://www.sportesalute.eu/images/scuola/primaria/Avviso_Pubblico_Tutor_Sport_a_Scuola_6-11_anni_a.s._2026_2027.pdf",
-          "dotazione": "",
-          "documenti": [],
-          "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
-          "destinatari": []
-        },
-        {
-          "titolo": "Scarica l'Avviso Pubblico",
-          "ente": "Sport e Salute",
-          "scadenza": "",
           "link": "https://www.sportesalute.eu/images/rigenerazioni/RiGenerazioni_Avviso_Pubblico_Fase_3.pdf",
           "dotazione": "",
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "aps",
-            "ets"
+            "ets",
+            "aps"
           ]
         },
         {
