@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-27 15:58:21.562195",
+  "data": "2026-12-28 19:55:05.328535",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,18 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
-          "ente": "Gruppo Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-          "dotazione": "",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
-          "destinatari": []
-        },
         {
           "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
           "ente": "Fondazione Intesa Sanpaolo",
@@ -58,6 +46,18 @@
           "destinatari": [
             "ets"
           ]
+        },
+        {
+          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
+          "ente": "Gruppo Intesa Sanpaolo",
+          "scadenza": "SCADENZA:31/12/2026",
+          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
+          "destinatari": []
         },
         {
           "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
@@ -138,9 +138,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "asd",
+            "ets",
             "ssd",
-            "ets"
+            "asd"
           ]
         },
         {
@@ -154,9 +154,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "asd",
+            "ets",
             "ssd",
-            "ets"
+            "asd"
           ]
         },
         {
@@ -223,8 +223,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "aps",
-            "odv"
+            "odv",
+            "aps"
           ]
         },
         {
