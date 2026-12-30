@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-29 17:02:41.307038",
+  "data": "2026-12-30 19:06:51.958817",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -16,9 +16,9 @@
           "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
           "dotazione": "",
           "documenti": [
+            "progetto",
             "modulo",
-            "domanda",
-            "progetto"
+            "domanda"
           ],
           "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
           "destinatari": []
@@ -200,8 +200,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "ets",
-            "aps"
+            "aps",
+            "ets"
           ]
         },
         {
