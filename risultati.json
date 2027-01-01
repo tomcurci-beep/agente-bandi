@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-31 17:03:04.906010",
+  "data": "2027-01-01 17:13:49.092304",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -9,56 +9,6 @@
       "fonte": "CSVNet (filtro: associazioni sportive)",
       "totale": 10,
       "bandi": [
-        {
-          "titolo": "Linee Guida 2025-2026 per le richieste di contributo al Fondo di beneficenza di Intesa Sanpaolo",
-          "ente": "Gruppo Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/linee-guida-2025-2026-per-le-richieste-di-contributo-al-fondo-di-beneficenza-di-intesa-sanpaolo/",
-          "dotazione": "",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "linee guida 2025-2026 per le richieste di contributo al fondo di beneficenza di intesa sanpaolo – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Contributi per progetti di utilità sociale – direttrici di intervento 2026",
-          "ente": "Fondazione Intesa Sanpaolo",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/contributi-per-progetti-di-utilita-sociale-direttrici-di-intervento-2026/",
-          "dotazione": "",
-          "documenti": [
-            "modulo",
-            "domanda",
-            "progetto"
-          ],
-          "oggetto": "contributi per progetti di utilità sociale – direttrici di intervento 2026 – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Iniziative in cofinanziamento per l’inclusione digitale – Regolamento 2026",
-          "ente": "Fondo per la Repubblica Digitale",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/iniziative-in-cofinanziamento-per-linclusione-digitale-regolamento-2026/",
-          "dotazione": "dotazione finanziaria disponibile\nil fondo mette a disposizione uno stanziamento iniziale pari a\n9.480.452 euro",
-          "documenti": [],
-          "oggetto": "iniziative in cofinanziamento per l’inclusione digitale – regolamento 2026 – infobandi csvnet",
-          "destinatari": []
-        },
-        {
-          "titolo": "Incentivi agli ETS per assunzione persone con disabilità under 35",
-          "ente": "Ministero per le disabilità",
-          "scadenza": "SCADENZA:31/12/2026",
-          "link": "https://infobandi.csvnet.it/incentivi-agli-ets-per-assunzione-persone-con-disabilita-under-35/",
-          "dotazione": "contributo\nper ciascuna assunzione il contributo è riconosciuto nella misura massima di\n12.000 euro",
-          "documenti": [
-            "domanda"
-          ],
-          "oggetto": "incentivi agli ets per assunzione persone con disabilità under 35 – infobandi csvnet",
-          "destinatari": [
-            "ets"
-          ]
-        },
         {
           "titolo": "Sport e inclusione giovanile per sostenere i giovani colpiti dalle crisi umanitarie",
           "ente": "Commissione europea - DG Istruzione, Cultura, Gioventù, Sport - EACEA",
@@ -120,6 +70,48 @@
           ],
           "oggetto": "bando 2027 del “fondo nazionale per la rievocazione storica” – infobandi csvnet",
           "destinatari": []
+        },
+        {
+          "titolo": "Partenariati per il giornalismo",
+          "ente": "Commissione Europea - DG CONNECT",
+          "scadenza": "SCADENZA:04/02/2027",
+          "link": "https://infobandi.csvnet.it/partenariati-per-il-giornalismo/",
+          "dotazione": "dotazione finanziaria disponibile\n7.000.000 euro",
+          "documenti": [],
+          "oggetto": "il motore di ricerca sulle opportunità di finanziamento per il volontariato e terzo settore",
+          "destinatari": []
+        },
+        {
+          "titolo": "KA1 Attività di partecipazione dei giovani – 1^ scadenza",
+          "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura",
+          "scadenza": "SCADENZA:11/02/2027",
+          "link": "https://infobandi.csvnet.it/ka1-attivita-di-partecipazione-dei-giovani-1-scadenza-5-2/",
+          "dotazione": "contributo\nsovvenzione ue massima\n60.000 euro",
+          "documenti": [],
+          "oggetto": "ka1 attività di partecipazione dei giovani – 1^ scadenza – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "KA1 – Mobilità nel settore della Gioventù – 1^ scadenza",
+          "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura",
+          "scadenza": "SCADENZA:11/02/2027",
+          "link": "https://infobandi.csvnet.it/ka1-mobilita-nel-settore-della-gioventu-1-scadenza-5/",
+          "dotazione": "",
+          "documenti": [
+            "domanda"
+          ],
+          "oggetto": "ka1 – mobilità nel settore della gioventù – 1^ scadenza – infobandi csvnet",
+          "destinatari": []
+        },
+        {
+          "titolo": "KA1- DiscoveryEU a favore dell’inclusione",
+          "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura",
+          "scadenza": "SCADENZA:11/02/2027",
+          "link": "https://infobandi.csvnet.it/ka1-discoveryeu-a-favore-dellinclusione-5/",
+          "dotazione": "dotazione finanziaria disponibile\n837.022 euro",
+          "documenti": [],
+          "oggetto": "ka1- discoveryeu a favore dell’inclusione – infobandi csvnet",
+          "destinatari": []
         }
       ]
     },
@@ -138,9 +130,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "ssd",
-            "asd"
+            "asd",
+            "ets"
           ]
         },
         {
@@ -154,9 +146,9 @@
           ],
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
-            "ets",
             "ssd",
-            "asd"
+            "asd",
+            "ets"
           ]
         },
         {
@@ -223,8 +215,8 @@
           "documenti": [],
           "oggetto": ">/procset[/pdf/text/imageb/imagec/imagei] >>/mediabox[ 0 0 595.32 841.92] /contents 4 0 r/group<",
           "destinatari": [
-            "odv",
-            "aps"
+            "aps",
+            "odv"
           ]
         },
         {
