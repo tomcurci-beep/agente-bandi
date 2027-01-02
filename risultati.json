@@ -1,5 +1,5 @@
 {
-  "data": "2027-01-01 17:13:49.092304",
+  "data": "2027-01-02 16:04:10.843131",
   "filtri": {
     "destinatario": "associazioni sportive",
     "solo_aperti": true
@@ -82,6 +82,16 @@
           "destinatari": []
         },
         {
+          "titolo": "KA1 – Mobilità del personale nel settore dello Sport",
+          "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura",
+          "scadenza": "SCADENZA:11/02/2027",
+          "link": "https://infobandi.csvnet.it/ka1-mobilita-del-personale-nel-settore-dello-sport-3/",
+          "dotazione": "",
+          "documenti": [],
+          "oggetto": "ka1 – mobilità del personale nel settore dello sport – infobandi csvnet",
+          "destinatari": []
+        },
+        {
           "titolo": "KA1 Attività di partecipazione dei giovani – 1^ scadenza",
           "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura",
           "scadenza": "SCADENZA:11/02/2027",
@@ -102,16 +112,6 @@
           ],
           "oggetto": "ka1 – mobilità nel settore della gioventù – 1^ scadenza – infobandi csvnet",
           "destinatari": []
-        },
-        {
-          "titolo": "KA1- DiscoveryEU a favore dell’inclusione",
-          "ente": "Commissione Europea - DG Educazione, Giovani, Sport e Cultura",
-          "scadenza": "SCADENZA:11/02/2027",
-          "link": "https://infobandi.csvnet.it/ka1-discoveryeu-a-favore-dellinclusione-5/",
-          "dotazione": "dotazione finanziaria disponibile\n837.022 euro",
-          "documenti": [],
-          "oggetto": "ka1- discoveryeu a favore dell’inclusione – infobandi csvnet",
-          "destinatari": []
         }
       ]
     },
@@ -131,8 +131,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "ssd",
-            "asd",
-            "ets"
+            "ets",
+            "asd"
           ]
         },
         {
@@ -147,8 +147,8 @@
           "oggetto": "registro nazionale delle attività sportive dilettantistiche",
           "destinatari": [
             "ssd",
-            "asd",
-            "ets"
+            "ets",
+            "asd"
           ]
         },
         {
@@ -192,8 +192,8 @@
           "documenti": [],
           "oggetto": "\b\r\u000b\u000b\u000b\u000f\u000e\r\u0010\u0014!\u0015\u0014\u0012\u0012\u0014(\u001d\u001e\u0018!0*21/*.-4;k@48g9-.bybgnptut3?]c\\rbkstq��\u0000c\u0001\u000e\u000f\u000f\u0014\u0011\u0014'\u0015\u0015'q6.6qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t",
           "destinatari": [
-            "ets",
-            "aps"
+            "aps",
+            "ets"
           ]
         },
         {
